@@ -1,0 +1,11 @@
+Hello, this is Saurabh
+Hello, this is the contents of file1
+This is the third line
+Hi, this is Saurabh Kailas
+<quit>
+Hello, this is Saurabh
+Hi
+Hi
+new text
+new text 2
+Hi new text
